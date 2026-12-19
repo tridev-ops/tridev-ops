@@ -65,58 +65,6 @@ I work mostly in **JavaScript / TypeScript** and **Python**, with **Next.js**, *
 
 ---
 
-## Featured Projects
-
-<details open>
-<summary><b>💬 Pro-Chat: Real-Time Chat App</b></summary>
-
-<br>
-
-A real-time chat app split into a frontend client and a WebSocket server.
-
-| | |
-|---|---|
-| **Stack** | TypeScript, Next.js, WebSockets / Socket.IO |
-| **Client** | [pro-chat-client](https://github.com/tridev-ops/pro-chat-client): frontend UI for Pro-Chat |
-| **Server** | [pro-chat-socket-server](https://github.com/tridev-ops/pro-chat-socket-server): real-time WebSocket server |
-
-</details>
-
-<details>
-<summary><b>🕹️ Web Games: Classic Arcade & Board Games</b></summary>
-
-<br>
-
-A collection of classic arcade and board games built with vanilla JavaScript, HTML5 and CSS3. No frameworks, no dependencies.
-
-Repository: [web-games](https://github.com/tridev-ops/web-games)
-
-</details>
-
-<details>
-<summary><b>📥 YT Downloader</b></summary>
-
-<br>
-
-A YouTube downloader tool written in Python.
-
-Repository: [yt-downloader](https://github.com/tridev-ops/yt-downloader)
-
-</details>
-
-<details>
-<summary><b>🔗 URL Shortener</b></summary>
-
-<br>
-
-A URL shortener built with TypeScript.
-
-Repository: [url-shortener](https://github.com/tridev-ops/url-shortener)
-
-</details>
-
----
-
 ## GitHub Analytics
 
 <div align="center">
