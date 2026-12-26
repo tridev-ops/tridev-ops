@@ -69,10 +69,12 @@ I work mostly in **JavaScript / TypeScript** and **Python**, with **Next.js**, *
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.shion.dev/api?username=tridev-ops&title_color=58a6ff&icon_color=0e75b6&text_color=c9d1d9&bg_color=0d1117&border_color=0e75b6&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=tridev-ops&title_color=58a6ff&icon_color=0e75b6&text_color=c9d1d9&bg_color=0d1117&border_color=0e75b6&hide_border=true&include_all_commits=true&count_private=true&layout=compact" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com/?user=tridev-ops&background=0D1117&border=0E75B6&ring=0E75B6&fire=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=0E75B6&sideLabels=0E75B6&dates=C9D1D9&stroke=0E75B6&hide_border=true" alt="GitHub streak" />
+<div align="center">
+  <img height="180" src="./assets/stats.svg" alt="GitHub stats" />
+  <img height="180" src="./assets/top-langs.svg" alt="Top languages" />
+  <br />
+  <img height="180" src="https://streak-stats.demolab.com/?user=tridev-ops&background=0D1117&border=0E75B6&ring=0E75B6&fire=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=0E75B6&sideLabels=0E75B6&dates=C9D1D9&stroke=0E75B6&hide_border=true" alt="GitHub streak" />
+</div>
 
 
 </div>
