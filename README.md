@@ -68,12 +68,12 @@ I work mostly in **JavaScript / TypeScript** and **Python**, with **Next.js**, *
 ## GitHub Analytics
 
 <div align="center">
-
-<div align="center">
-  <img height="180" src="./assets/stats.svg" alt="GitHub stats" />
-  <img height="180" src="./assets/top-langs.svg" alt="Top languages" />
-  <br />
   <img height="180" src="https://streak-stats.demolab.com/?user=tridev-ops&background=0D1117&border=0E75B6&ring=0E75B6&fire=58A6FF&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=0E75B6&sideLabels=0E75B6&dates=C9D1D9&stroke=0E75B6&hide_border=true" alt="GitHub streak" />
+  <br />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tridev-ops&theme=github_dark" alt="Profile details" />
+  <br />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tridev-ops&theme=github_dark" alt="Repos per language" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tridev-ops&theme=github_dark" alt="Most commit language" />
 </div>
 
 
